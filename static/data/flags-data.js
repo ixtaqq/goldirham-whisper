@@ -4,7 +4,6 @@ export const flagMap = {
   "Bank of England": "🇬🇧",
   "ECB Press Releases": "🇪🇺",
   "JPX / TSE": "🇯🇵",
-  "MSCI": "🇺🇸",
   "ONS UK Release Calendar": "🇬🇧",
   "SEC Press Releases": "🇺🇸"
 };

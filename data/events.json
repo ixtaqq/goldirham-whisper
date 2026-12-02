@@ -169,84 +169,6 @@
     ]
   },
   {
-    "date": "2026-11-26",
-    "title": "Provisional population estimate for the UK: mid-2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Provisional mid-year estimate of the total population of the UK.",
-    "url": "https://www.ons.gov.uk/releases/provisionalpopulationestimatefortheukmid2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Economic activity and social change in the UK, real-time indicators: 26 November 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
-    "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators26november2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Long-term international migration, provisional: year ending June 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Estimates of UK long-term international migration, year ending June 2012 to year ending June 2026. These are official statistics in development. Long-term refers to people entering or leaving the UK for a period of at least 12 months.",
-    "url": "https://www.ons.gov.uk/releases/longterminternationalmigrationprovisionalyearendingjune2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "UK Input-output analysis tool: 2019 to 2024",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "New interactive tool showing the use of different products by UK industries, and accompanying guidance. \n\nThe tool shows which industries are the most significant users of a selected product, and which products are required to make other goods and services in the UK economy.  The tool contains data from 2019 to 2024. All the data in the tool are consistent with the Input Output analysis tables of that year.",
-    "url": "https://www.ons.gov.uk/releases/ukinputoutputanalysistool2019to2024",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Young people not in education, employment or training (NEET), UK: November 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Estimates of young people (aged 16 to 24 years) who are not in education, employment or training, by age and sex. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/youngpeoplenotineducationemploymentortrainingneetuknovember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "UK Input-output analytical tables: 2024",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Industry by industry, product by product and further analysis tables derived from the annual Supply and Use Tables (SUTs).",
-    "url": "https://www.ons.gov.uk/releases/ukinputoutputanalyticaltables2024",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-11-27",
     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
     "source": "ECB Press Releases",
@@ -318,6 +240,110 @@
     "type": "economics",
     "description": "Spending and numbers employed on research and development performed by businesses in the UK, including data on sources of funds and regional distribution.",
     "url": "https://www.ons.gov.uk/releases/businessenterpriseresearchanddevelopmentuk2025",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+    "tags": [
+      "bank of england",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+    "source": "SEC Press Releases",
+    "type": "economics",
+    "description": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+    "tags": [
+      "sec press releases",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Alignment between public sector finances and national accounts: December 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Aligning public sector finances and UK National Accounts using public sector financial data and Blue Book data.",
+    "url": "https://www.ons.gov.uk/releases/alignmentbetweenpublicsectorfinancesandnationalaccountsdecember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Mergers and acquisitions involving UK companies: July to September 2026  time series",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Quarterly data on the value and number of mergers, acquisitions and disposals involving UK companies with values of £1 million or more.",
+    "url": "https://www.ons.gov.uk/releases/mergersandacquisitionsmainvolvingukcompaniesjulytoseptember2026timeseries",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Labour market outcomes following community-led musculoskeletal treatment, England:  April 2016 to March 2025",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Changes in employee earnings, employment and receipt of any benefit before and after community-led treatment for musculoskeletal problems.",
+    "url": "https://www.ons.gov.uk/releases/labourmarketoutcomesofphysiotherapy",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "National population estimates broken down into small geographical areas (Super Output Areas, health geographies, electoral wards, Parliamentary constituencies and National Parks).",
+    "url": "https://www.ons.gov.uk/releases/populationestimatesbyoutputareaselectoralhealthandothergeographiesenglandandwalesmid2025",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Mergers and Acquisitions involving UK companies: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Mergers and Acquisitions involving UK companies, July to September 2026",
+    "url": "https://www.ons.gov.uk/releases/mergersandacquisitionsinvolvingukcompaniesjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Capital stocks and fixed capital consumption, UK: 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Annual estimates of the value and types of non-financial assets used in the production of goods or services within the UK economy and their loss in value over time.",
+    "url": "https://www.ons.gov.uk/releases/capitalstocksandfixedcapitalconsumptionuk2026",
     "tags": [
       "ons uk release calendar",
       "economics",

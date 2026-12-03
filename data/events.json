@@ -65,19 +65,6 @@
     ]
   },
   {
-    "date": "2026-11-18",
-    "title": "Boris Vujčić: Financial Stability Review - November 2026",
-    "source": "ECB Press Releases",
-    "type": "economics",
-    "description": "",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-    "tags": [
-      "ecb press releases",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-11-19",
     "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
     "source": "Bank of England",
@@ -208,45 +195,6 @@
     ]
   },
   {
-    "date": "2026-11-27",
-    "title": "Quarterly suicide death registrations in England: 2001 to 2025 registrations and Quarter 1 (Jan to Mar) to Quarter 3 (July to Sept) 2026 provisional data",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Provisional rate and number of suicide deaths registered in England per quarter. Includes 2001 to 2025 registrations and provisional data for Quarter 1 (Jan to Mar) to Quarter 3 (July to Sept) 2026. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/quarterlysuicidedeathregistrationsinengland2001to2025registrationsandquarter1jantomartoquarter3julytosept2026provisionaldata",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Inclusive wealth and income accounts, UK: 2005 to 2025",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Estimates and analysis of economic progress, including a broader range of economic activities and assets than gross domestic product (GDP), like unpaid household services, ecosystem services, and more. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/inclusivewealthandincomeaccountsuk2005to2024",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Business enterprise research and development, UK: 2025",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Spending and numbers employed on research and development performed by businesses in the UK, including data on sources of funds and regional distribution.",
-    "url": "https://www.ons.gov.uk/releases/businessenterpriseresearchanddevelopmentuk2025",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-12-01",
     "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
     "source": "Bank of England",
@@ -344,6 +292,58 @@
     "type": "economics",
     "description": "Annual estimates of the value and types of non-financial assets used in the production of goods or services within the UK economy and their loss in value over time.",
     "url": "https://www.ons.gov.uk/releases/capitalstocksandfixedcapitalconsumptionuk2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "ECB publishes new digital euro progress report",
+    "source": "ECB Press Releases",
+    "type": "economics",
+    "description": "",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+    "tags": [
+      "ecb press releases",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Working and workless households in the UK: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "The economic status of households in the UK and the people living in them, where at least one person is aged 16 to 64 years. Taken from the Labour Force Survey.",
+    "url": "https://www.ons.gov.uk/releases/workingandworklesshouseholdsintheukjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Deaths registered weekly in England and Wales, provisional: week ending 20 November 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Provisional number of deaths registered in England and Wales in the latest weeks.",
+    "url": "https://www.ons.gov.uk/releases/deathsregisteredweeklyinenglandandwalesprovisionalweekending20november2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Combined measure of domestic abuse, sexual victimisation and stalking victim characteristics, England and Wales: year ending March 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Data on the combined measure of domestic abuse, sexual victimisation and stalking, including characteristics of victims, from the Crime Survey for England and Wales",
+    "url": "https://www.ons.gov.uk/releases/combinedmeasureofdomesticabusesexualvictimisationandstalkingenglandandwalesyearendingmarch2026",
     "tags": [
       "ons uk release calendar",
       "economics",

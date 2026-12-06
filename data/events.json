@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-    "tags": [
-      "bank of england",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-11-13",
     "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
     "source": "Bank of England",
@@ -222,11 +209,11 @@
   },
   {
     "date": "2026-12-03",
-    "title": "Economic activity and social change in the UK, real-time indicators: 3 December 2026",
+    "title": "Experiences of NHS healthcare services in England: 03 December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
-    "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators3december2026",
+    "description": "Patient experiences of accessing healthcare from the ONS Health Insight Survey, funded by NHS England. These are official statistics in development.",
+    "url": "https://www.ons.gov.uk/releases/experiencesofnhshealthcareservicesinengland03december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -235,11 +222,11 @@
   },
   {
     "date": "2026-12-03",
-    "title": "Experiences of NHS healthcare services in England: 03 December 2026",
+    "title": "Economic activity and social change in the UK, real-time indicators: 3 December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Patient experiences of accessing healthcare from the ONS Health Insight Survey, funded by NHS England. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/experiencesofnhshealthcareservicesinengland03december2026",
+    "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
+    "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators3december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -287,11 +274,11 @@
   },
   {
     "date": "2026-12-04",
-    "title": "Profitability of UK companies: April to June 2026",
+    "title": "Calculating smoothed seasonally adjusted estimates at ONS",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The net rate of return on capital employed for UK private non-financial corporations related to their UK operations.",
-    "url": "https://www.ons.gov.uk/releases/profitabilityofukcompaniesapriltojune2026",
+    "description": "Outlines the details of calculating a smoothed seasonally adjusted estimate of monthly economic time series, such as GDP. This is to complement existing seasonally adjusted estimates.",
+    "url": "https://www.ons.gov.uk/releases/calculatingsmoothedseasonallyadjustedestimatesatons",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -300,11 +287,11 @@
   },
   {
     "date": "2026-12-04",
-    "title": "Calculating smoothed seasonally adjusted estimates at ONS",
+    "title": "Profitability of UK companies: April to June 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Outlines the details of calculating a smoothed seasonally adjusted estimate of monthly economic time series, such as GDP. This is to complement existing seasonally adjusted estimates.",
-    "url": "https://www.ons.gov.uk/releases/calculatingsmoothedseasonallyadjustedestimatesatons",
+    "description": "The net rate of return on capital employed for UK private non-financial corporations related to their UK operations.",
+    "url": "https://www.ons.gov.uk/releases/profitabilityofukcompaniesapriltojune2026",
     "tags": [
       "ons uk release calendar",
       "economics",

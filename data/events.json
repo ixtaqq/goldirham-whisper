@@ -183,11 +183,11 @@
   },
   {
     "date": "2026-12-03",
-    "title": "Experiences of NHS healthcare services in England: 03 December 2026",
+    "title": "Economic activity and social change in the UK, real-time indicators: 3 December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Patient experiences of accessing healthcare from the ONS Health Insight Survey, funded by NHS England. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/experiencesofnhshealthcareservicesinengland03december2026",
+    "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
+    "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators3december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -196,11 +196,11 @@
   },
   {
     "date": "2026-12-03",
-    "title": "Economic activity and social change in the UK, real-time indicators: 3 December 2026",
+    "title": "Experiences of NHS healthcare services in England: 03 December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
-    "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators3december2026",
+    "description": "Patient experiences of accessing healthcare from the ONS Health Insight Survey, funded by NHS England. These are official statistics in development.",
+    "url": "https://www.ons.gov.uk/releases/experiencesofnhshealthcareservicesinengland03december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -248,11 +248,11 @@
   },
   {
     "date": "2026-12-04",
-    "title": "Calculating smoothed seasonally adjusted estimates at ONS",
+    "title": "Profitability of UK companies: April to June 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Outlines the details of calculating a smoothed seasonally adjusted estimate of monthly economic time series, such as GDP. This is to complement existing seasonally adjusted estimates.",
-    "url": "https://www.ons.gov.uk/releases/calculatingsmoothedseasonallyadjustedestimatesatons",
+    "description": "The net rate of return on capital employed for UK private non-financial corporations related to their UK operations.",
+    "url": "https://www.ons.gov.uk/releases/profitabilityofukcompaniesapriltojune2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -261,11 +261,11 @@
   },
   {
     "date": "2026-12-04",
-    "title": "Profitability of UK companies: April to June 2026",
+    "title": "Calculating smoothed seasonally adjusted estimates at ONS",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The net rate of return on capital employed for UK private non-financial corporations related to their UK operations.",
-    "url": "https://www.ons.gov.uk/releases/profitabilityofukcompaniesapriltojune2026",
+    "description": "Outlines the details of calculating a smoothed seasonally adjusted estimate of monthly economic time series, such as GDP. This is to complement existing seasonally adjusted estimates.",
+    "url": "https://www.ons.gov.uk/releases/calculatingsmoothedseasonallyadjustedestimatesatons",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -320,6 +320,32 @@
     "url": "https://www.ons.gov.uk/releases/reviewofhistoricalgrossfixedcapitalformationgfcfcurrentandupcomingworkdecember2026",
     "tags": [
       "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+    "source": "SEC Press Releases",
+    "type": "economics",
+    "description": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+    "tags": [
+      "sec press releases",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+    "source": "SEC Press Releases",
+    "type": "economics",
+    "description": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+    "tags": [
+      "sec press releases",
       "economics",
       "economics"
     ]

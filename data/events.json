@@ -1,19 +1,6 @@
 [
   {
     "date": "2026-11-13",
-    "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "Joint media release",
-    "url": "https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release",
-    "tags": [
-      "bank of england",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-13",
     "title": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
     "source": "SEC Press Releases",
     "type": "economics",
@@ -21,19 +8,6 @@
     "url": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
     "tags": [
       "sec press releases",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "The Market Participants Group (MPG) is a senior-level forum for financial market participants to share their views on relevant themes and narratives in financial markets with members of the Bank of England’s Monetary Policy Committee.",
-    "url": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
-    "tags": [
-      "bank of england",
       "economics",
       "economics"
     ]
@@ -78,45 +52,6 @@
     ]
   },
   {
-    "date": "2026-11-26",
-    "title": "Payments systems Memorandum of Understanding",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
-    "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-    "tags": [
-      "bank of england",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
-    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-    "tags": [
-      "bank of england",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Financial Policy Committee Record – November 2026",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
-    "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-    "tags": [
-      "bank of england",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-11-27",
     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
     "source": "ECB Press Releases",
@@ -138,19 +73,6 @@
     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
     "tags": [
       "ecb press releases",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
-    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
-    "tags": [
-      "bank of england",
       "economics",
       "economics"
     ]
@@ -188,45 +110,6 @@
     "type": "economics",
     "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
     "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators3december2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "Experiences of NHS healthcare services in England: 03 December 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Patient experiences of accessing healthcare from the ONS Health Insight Survey, funded by NHS England. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/experiencesofnhshealthcareservicesinengland03december2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "Effects of taxes and benefits on UK household income: financial year ending 2025",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Estimates of average household income in the UK, with the analysis on the effects of taxes (both direct and indirect) and benefits (both cash and in kind) on the redistribution of household income, inclusive of changes over time, accounting for inflation and household composition.",
-    "url": "https://www.ons.gov.uk/releases/effectsoftaxesandbenefitsonukhouseholdincomefinancialyearending2025",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "title": "Business insights and impact on the UK economy: 3 December 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "The impact of challenges facing the economy and other events on UK businesses, including financial performance, workforce, trade and business resilience.",
-    "url": "https://www.ons.gov.uk/releases/businessinsightsandimpactontheukeconomy3december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -346,6 +229,45 @@
     "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
     "tags": [
       "sec press releases",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Deaths registered weekly in England and Wales, provisional: week ending 27 November 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Provisional number of deaths registered in England and Wales in the latest weeks.",
+    "url": "https://www.ons.gov.uk/releases/deathsregisteredweeklyinenglandandwalesprovisionalweekending27november2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Drug misuse in England and Wales: year ending March 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "An overview of the extent and trends in the use of controlled drugs for people aged 16 to 59 years. Data are from the Crime Survey for England and Wales.",
+    "url": "https://www.ons.gov.uk/releases/drugmisuseinenglandandwalesyearendingmarch2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "The UK Tourism Satellite Account (UK-TSA): 2024",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Annual inbound, outbound and domestic expenditure on tourism, internal tourism consumption and employment for the tourism industries.",
+    "url": "https://www.ons.gov.uk/releases/theuktourismsatelliteaccountuktsa2024",
+    "tags": [
+      "ons uk release calendar",
       "economics",
       "economics"
     ]

@@ -91,19 +91,6 @@
     ]
   },
   {
-    "date": "2026-11-27",
-    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-    "source": "ECB Press Releases",
-    "type": "economics",
-    "description": "",
-    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-    "tags": [
-      "ecb press releases",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-12-01",
     "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
     "source": "Bank of England",
@@ -195,19 +182,6 @@
     ]
   },
   {
-    "date": "2026-12-10",
-    "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Subnational trends in period life expectancy, a measure of the average number of years people will live beyond their current age.",
-    "url": "https://www.ons.gov.uk/releases/lifeexpectancyforlocalareasoftheukbetween2001to2003and2023to2025",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-12-11",
     "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
     "source": "SEC Press Releases",
@@ -260,12 +234,12 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "Index of Production, UK: October 2026",
+    "date": "2026-12-15",
+    "title": "International trade in UK nations, regions and cities: 2024",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Movements in the volume of production for the UK production industries: manufacturing, mining and quarrying, energy supply, and water and waste management. Figures are seasonally adjusted.",
-    "url": "https://www.ons.gov.uk/releases/indexofproductionukoctober2026",
+    "description": "Estimated value of exports and imports of goods and services for International Territory Levels 1, 2 and 3, and city regions. Includes EU and non-EU split along with data for top 20 partner countries.",
+    "url": "https://www.ons.gov.uk/releases/internationaltradeinuknationsregionsandcities2024",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -273,12 +247,12 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "GDP monthly estimate, UK: October 2026 time series",
+    "date": "2026-12-15",
+    "title": "UK labour market statistics quarterly quality assessment: December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Time series data as part of the monthly GDP publication.",
-    "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026timeseries",
+    "description": "A quarterly quality assessment of UK labour market statistics.",
+    "url": "https://www.ons.gov.uk/releases/uklabourmarketstatisticsquarterlyqualityassessmentdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -286,12 +260,12 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "UK trade: October 2026",
+    "date": "2026-12-15",
+    "title": "Earnings and employment from Pay As You Earn Real Time Information, UK: December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Total value of UK exports and imports of goods and services in current prices, chained volume measures and implied deflators.",
-    "url": "https://www.ons.gov.uk/releases/uktradeoctober2026",
+    "description": "Monthly estimates of payrolled employees and their pay from HM Revenue and Customs’ (HMRC’s) Pay As You Earn (PAYE) Real Time Information (RTI) data. This is a joint release between HMRC and the Office for National Statistics (ONS).",
+    "url": "https://www.ons.gov.uk/releases/earningsandemploymentfrompayasyouearnrealtimeinformationukdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -299,12 +273,12 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "GDP monthly estimate, UK: October 2026",
+    "date": "2026-12-15",
+    "title": "Labour market statistics time series: December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Gross domestic product (GDP) measures the value of goods and services produced in the UK. It estimates the size of and growth in the economy.",
-    "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
+    "description": "Large dataset which contains labour market statistics data time series.",
+    "url": "https://www.ons.gov.uk/releases/labourmarketstatisticstimeseriesdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -312,12 +286,12 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "UK Trade: October 2026 time series",
+    "date": "2026-12-15",
+    "title": "Public sector employment, UK: September 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Total value of UK exports and imports of goods and services in current prices, chained volume measures and implied deflators.",
-    "url": "https://www.ons.gov.uk/releases/uktradeoctober2026timeseries",
+    "description": "Quarterly estimates on a headcount and full-time equivalent basis by sector, industry and region.",
+    "url": "https://www.ons.gov.uk/releases/publicsectoremploymentukseptember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -325,12 +299,12 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "Index of Production, UK: October 2026 time series",
+    "date": "2026-12-15",
+    "title": "Public sector employment, UK: September 2026 time series",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Movements in the volume of production for the UK production industries: manufacturing, mining and quarrying, energy supply, and water and waste management. Figures are seasonally adjusted.",
-    "url": "https://www.ons.gov.uk/releases/indexofproductionukoctober2026timeseries",
+    "description": "Seasonally adjusted and non-seasonally adjusted quarterly time series of UK public sector employment, containing the latest estimates.",
+    "url": "https://www.ons.gov.uk/releases/publicsectoremploymentukseptember2026timeseries",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -338,12 +312,25 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "Construction output in Great Britain: October 2026",
+    "date": "2026-12-15",
+    "title": "UK Labour Market: December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Short-term measures of output by construction industry in October 2026.",
-    "url": "https://www.ons.gov.uk/releases/constructionoutputingreatbritainoctober2026",
+    "description": "Estimates of employment, unemployment, inactivity, average weekly earnings, vacancies and other labour market related statistics for the UK.",
+    "url": "https://www.ons.gov.uk/releases/uklabourmarketdecember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Labour market in the regions of the UK: December 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Regional, local authority, and parliamentary constituency breakdowns of changes in UK employment, unemployment, and economic inactivity, and other related statistics. These are official statistics in development.",
+    "url": "https://www.ons.gov.uk/releases/labourmarketintheregionsoftheukdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",

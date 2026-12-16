@@ -208,12 +208,38 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "Index of Services, UK: October 2026",
+    "date": "2026-12-16",
+    "title": "Index-linked Treasury Stock",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+    "tags": [
+      "bank of england",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+    "source": "SEC Press Releases",
+    "type": "economics",
+    "description": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+    "tags": [
+      "sec press releases",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Contributions to the 12-month rate of CPI(H) by import intensity: November 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Monthly movements in  gross value added for the service industries which overall account for around 79% of UK Gross Domestic Product (GDP).",
-    "url": "https://www.ons.gov.uk/releases/indexofservicesukoctober2026",
+    "description": "A longer time series of contributions to the Consumer Prices Index including owner occupiers' housing costs (CPIH) and Consumer Prices Index (CPI), UK, monthly.",
+    "url": "https://www.ons.gov.uk/releases/contributionstothe12monthrateofcpihbyimportintensitynovember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -221,12 +247,12 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "title": "Index of Services, UK: October 2026 time series",
+    "date": "2026-12-16",
+    "title": "Private rental affordability, England, Wales and Northern Ireland: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Monthly movements in  gross value added for the service industries which overall account for around 79% of UK Gross Domestic Product (GDP).",
-    "url": "https://www.ons.gov.uk/releases/indexofservicesukoctober2026timeseries",
+    "description": "Private rent prices by country and English region, expressed as a percentage of gross monthly income of private renting households. Part of our additional measures of housing affordability series.",
+    "url": "https://www.ons.gov.uk/releases/privaterentalaffordabilityenglandwalesandnorthernireland2025",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -234,12 +260,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "International trade in UK nations, regions and cities: 2024",
+    "date": "2026-12-16",
+    "title": "Private rent and house prices, UK: December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Estimated value of exports and imports of goods and services for International Territory Levels 1, 2 and 3, and city regions. Includes EU and non-EU split along with data for top 20 partner countries.",
-    "url": "https://www.ons.gov.uk/releases/internationaltradeinuknationsregionsandcities2024",
+    "description": "The Price Index of Private Rents (PIPR) measures private rent inflation for new and existing tenancies. The UK House Price Index measures house price inflation.",
+    "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -247,12 +273,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "UK labour market statistics quarterly quality assessment: December 2026",
+    "date": "2026-12-16",
+    "title": "Business Register and Employment Survey (BRES): revised results 2024 for the UK",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "A quarterly quality assessment of UK labour market statistics.",
-    "url": "https://www.ons.gov.uk/releases/uklabourmarketstatisticsquarterlyqualityassessmentdecember2026",
+    "description": "The Business Register and Employment Survey (BRES) is the official source of employee and employment estimates by detailed geography and industry, for regions and some local authorities.",
+    "url": "https://www.ons.gov.uk/releases/businessregisterandemploymentsurveybresrevisedresults2024fortheuk",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -260,12 +286,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "Earnings and employment from Pay As You Earn Real Time Information, UK: December 2026",
+    "date": "2026-12-16",
+    "title": "Deaths registered weekly in England and Wales, provisional: week ending 4 December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Monthly estimates of payrolled employees and their pay from HM Revenue and Customs’ (HMRC’s) Pay As You Earn (PAYE) Real Time Information (RTI) data. This is a joint release between HMRC and the Office for National Statistics (ONS).",
-    "url": "https://www.ons.gov.uk/releases/earningsandemploymentfrompayasyouearnrealtimeinformationukdecember2026",
+    "description": "Provisional number of deaths registered in England and Wales in the latest weeks.",
+    "url": "https://www.ons.gov.uk/releases/deathsregisteredweeklyinenglandandwalesprovisionalweekending4december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -273,12 +299,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "Labour market statistics time series: December 2026",
+    "date": "2026-12-16",
+    "title": "Trends in UK business dynamism and productivity: 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Large dataset which contains labour market statistics data time series.",
-    "url": "https://www.ons.gov.uk/releases/labourmarketstatisticstimeseriesdecember2026",
+    "description": "Statistics on firm-level productivity, business dynamism and business markup estimates, showing how the economy has changed from 1997 to 2025. These are official statistics in development.",
+    "url": "https://www.ons.gov.uk/releases/trendsinukbusinessdynamismandproductivity2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -286,12 +312,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "Public sector employment, UK: September 2026",
+    "date": "2026-12-16",
+    "title": "Estimating excess deaths in the UK, methodology changes: December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Quarterly estimates on a headcount and full-time equivalent basis by sector, industry and region.",
-    "url": "https://www.ons.gov.uk/releases/publicsectoremploymentukseptember2026",
+    "description": "The development, testing and recommended implementation of public and bank holiday, and other adjustments in the estimation of excess deaths.",
+    "url": "https://www.ons.gov.uk/releases/estimatingexcessdeathsintheukmethodologychangesdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -299,12 +325,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "Public sector employment, UK: September 2026 time series",
+    "date": "2026-12-16",
+    "title": "Consumer price inflation, UK: November 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Seasonally adjusted and non-seasonally adjusted quarterly time series of UK public sector employment, containing the latest estimates.",
-    "url": "https://www.ons.gov.uk/releases/publicsectoremploymentukseptember2026timeseries",
+    "description": "<p>Price indices percentage changes and weights for the different measures of consumer price inflation. These are accredited official statistics.</p>\n\n<p>Detailed lower level indices, price quote data, and further microdata outputs supporting CPI, CPIH and RPI statistics. These supporting data are not accredited official statistics, but publication alongside our headline measures of inflation provides greater transparency and enables more detailed analysis of consumer price movements.</p>",
+    "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -312,12 +338,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "UK Labour Market: December 2026",
+    "date": "2026-12-16",
+    "title": "Producer price inflation, UK: November 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Estimates of employment, unemployment, inactivity, average weekly earnings, vacancies and other labour market related statistics for the UK.",
-    "url": "https://www.ons.gov.uk/releases/uklabourmarketdecember2026",
+    "description": "Changes in the prices of goods bought and sold by UK manufacturers including price indices of materials and fuels purchased (input prices) and factory gate prices (output prices).",
+    "url": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -325,12 +351,12 @@
     ]
   },
   {
-    "date": "2026-12-15",
-    "title": "Labour market in the regions of the UK: December 2026",
+    "date": "2026-12-16",
+    "title": "Producer price inflation, UK: November 2026 time series",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Regional, local authority, and parliamentary constituency breakdowns of changes in UK employment, unemployment, and economic inactivity, and other related statistics. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/labourmarketintheregionsoftheukdecember2026",
+    "description": "The time series dataset connected to the Producer price inflation, UK: November 2026 bulletin .",
+    "url": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026timeseries",
     "tags": [
       "ons uk release calendar",
       "economics",

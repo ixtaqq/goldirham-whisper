@@ -273,12 +273,51 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Business Register and Employment Survey (BRES): revised results 2024 for the UK",
+    "date": "2026-12-17",
+    "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "Exchange of letters between the Governor and the Chancellor",
+    "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+    "tags": [
+      "bank of england",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Monetary Policy Committee dates for 2028",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+    "tags": [
+      "bank of england",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "tags": [
+      "bank of england",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Economic activity and social change in the UK, real-time indicators: 17 December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The Business Register and Employment Survey (BRES) is the official source of employee and employment estimates by detailed geography and industry, for regions and some local authorities.",
-    "url": "https://www.ons.gov.uk/releases/businessregisterandemploymentsurveybresrevisedresults2024fortheuk",
+    "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
+    "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators17december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -286,12 +325,12 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Deaths registered weekly in England and Wales, provisional: week ending 4 December 2026",
+    "date": "2026-12-17",
+    "title": "Deaths registered monthly in England and Wales: November 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Provisional number of deaths registered in England and Wales in the latest weeks.",
-    "url": "https://www.ons.gov.uk/releases/deathsregisteredweeklyinenglandandwalesprovisionalweekending4december2026",
+    "description": "Number of deaths registered each month by area of usual residence for England and Wales, by region, county, health authorities, local and unitary authority, and London borough.",
+    "url": "https://www.ons.gov.uk/releases/deathsregisteredmonthlyinenglandandwalesnovember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -299,12 +338,12 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Trends in UK business dynamism and productivity: 2026",
+    "date": "2026-12-17",
+    "title": "Public opinions and social trends, Great Britain: November 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Statistics on firm-level productivity, business dynamism and business markup estimates, showing how the economy has changed from 1997 to 2025. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/trendsinukbusinessdynamismandproductivity2026",
+    "description": "Social insights on daily life and events, including Christmas spending and knowledge of cryptocurrency, from the Opinions and Lifestyle Survey (OPN).",
+    "url": "https://www.ons.gov.uk/releases/publicopinionsandsocialtrendsgreatbritainnovember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -312,12 +351,12 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Estimating excess deaths in the UK, methodology changes: December 2026",
+    "date": "2026-12-17",
+    "title": "Business insights and impact on the UK economy: 17 December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The development, testing and recommended implementation of public and bank holiday, and other adjustments in the estimation of excess deaths.",
-    "url": "https://www.ons.gov.uk/releases/estimatingexcessdeathsintheukmethodologychangesdecember2026",
+    "description": "The impact of challenges facing the economy and other events on UK businesses, including financial performance, workforce, trade and business resilience.",
+    "url": "https://www.ons.gov.uk/releases/businessinsightsandimpactontheukeconomy17december2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -325,12 +364,12 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Consumer price inflation, UK: November 2026",
+    "date": "2026-12-17",
+    "title": "Preliminary current price estimates of UK own-account data assets: 2011 to 2024",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "<p>Price indices percentage changes and weights for the different measures of consumer price inflation. These are accredited official statistics.</p>\n\n<p>Detailed lower level indices, price quote data, and further microdata outputs supporting CPI, CPIH and RPI statistics. These supporting data are not accredited official statistics, but publication alongside our headline measures of inflation provides greater transparency and enables more detailed analysis of consumer price movements.</p>",
-    "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026",
+    "description": "Estimates of investment in current price own-account data assets, by industry, sector and occupation. These are official statistics in development.",
+    "url": "https://www.ons.gov.uk/releases/preliminarycurrentpriceestimatesofukownaccountdataassets2011to2024",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -338,12 +377,12 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Producer price inflation, UK: November 2026",
+    "date": "2026-12-17",
+    "title": "Dwelling stock by tenure, UK: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Changes in the prices of goods bought and sold by UK manufacturers including price indices of materials and fuels purchased (input prices) and factory gate prices (output prices).",
-    "url": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026",
+    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
+    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -351,12 +390,12 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Producer price inflation, UK: November 2026 time series",
+    "date": "2026-12-17",
+    "title": "Foreign direct investment involving UK companies: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The time series dataset connected to the Producer price inflation, UK: November 2026 bulletin .",
-    "url": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026timeseries",
+    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
+    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
     "tags": [
       "ons uk release calendar",
       "economics",

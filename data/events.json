@@ -274,6 +274,32 @@
   },
   {
     "date": "2026-12-17",
+    "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+    "tags": [
+      "bank of england",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "tags": [
+      "bank of england",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-17",
     "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
     "source": "Bank of England",
     "type": "economics",
@@ -300,13 +326,13 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-    "source": "Bank of England",
+    "title": "Monetary policy decisions",
+    "source": "ECB Press Releases",
     "type": "economics",
-    "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "description": "",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
     "tags": [
-      "bank of england",
+      "ecb press releases",
       "economics",
       "economics"
     ]
@@ -378,11 +404,11 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Dwelling stock by tenure, UK: 2025",
+    "title": "Foreign direct investment involving UK companies: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
-    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
+    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
+    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -391,11 +417,11 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Foreign direct investment involving UK companies: 2025",
+    "title": "Dwelling stock by tenure, UK: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
-    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
+    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
+    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
     "tags": [
       "ons uk release calendar",
       "economics",

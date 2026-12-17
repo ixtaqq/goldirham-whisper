@@ -235,11 +235,11 @@
   },
   {
     "date": "2026-12-16",
-    "title": "Private rental affordability, England, Wales and Northern Ireland: 2025",
+    "title": "Contributions to the 12-month rate of CPI(H) by import intensity: November 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Private rent prices by country and English region, expressed as a percentage of gross monthly income of private renting households. Part of our additional measures of housing affordability series.",
-    "url": "https://www.ons.gov.uk/releases/privaterentalaffordabilityenglandwalesandnorthernireland2025",
+    "description": "A longer time series of contributions to the Consumer Prices Index including owner occupiers' housing costs (CPIH) and Consumer Prices Index (CPI), UK, monthly.",
+    "url": "https://www.ons.gov.uk/releases/contributionstothe12monthrateofcpihbyimportintensitynovember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -248,11 +248,11 @@
   },
   {
     "date": "2026-12-16",
-    "title": "Contributions to the 12-month rate of CPI(H) by import intensity: November 2026",
+    "title": "Private rental affordability, England, Wales and Northern Ireland: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "A longer time series of contributions to the Consumer Prices Index including owner occupiers' housing costs (CPIH) and Consumer Prices Index (CPI), UK, monthly.",
-    "url": "https://www.ons.gov.uk/releases/contributionstothe12monthrateofcpihbyimportintensitynovember2026",
+    "description": "Private rent prices by country and English region, expressed as a percentage of gross monthly income of private renting households. Part of our additional measures of housing affordability series.",
+    "url": "https://www.ons.gov.uk/releases/privaterentalaffordabilityenglandwalesandnorthernireland2025",
     "tags": [
       "ons uk release calendar",
       "economics",

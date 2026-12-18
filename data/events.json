@@ -326,11 +326,11 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Public opinions and social trends, Great Britain: November 2026",
+    "title": "Foreign direct investment involving UK companies: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Social insights on daily life and events, including Christmas spending and knowledge of cryptocurrency, from the Opinions and Lifestyle Survey (OPN).",
-    "url": "https://www.ons.gov.uk/releases/publicopinionsandsocialtrendsgreatbritainnovember2026",
+    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
+    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -339,13 +339,39 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Business insights and impact on the UK economy: 17 December 2026",
+    "title": "Dwelling stock by tenure, UK: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The impact of challenges facing the economy and other events on UK businesses, including financial performance, workforce, trade and business resilience.",
-    "url": "https://www.ons.gov.uk/releases/businessinsightsandimpactontheukeconomy17december2026",
+    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
+    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
     "tags": [
       "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "source": "ECB Press Releases",
+    "type": "economics",
+    "description": "",
+    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+    "tags": [
+      "ecb press releases",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+    "source": "SEC Press Releases",
+    "type": "economics",
+    "description": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+    "tags": [
+      "sec press releases",
       "economics",
       "economics"
     ]
@@ -357,6 +383,19 @@
     "type": "economics",
     "description": "These tables contain the number of online job adverts split by local authority and occupation (SOC 2020).",
     "url": "https://www.ons.gov.uk/releases/labourdemandvolumesbystandardoccupationclassificationsoc2020ukjanuary2017tonovember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Exploring quality of life and progress beyond GDP in the UK, drawing on the new quarterly headline national well-being measures.",
+    "url": "https://www.ons.gov.uk/releases/beyondgdpinsightsukheadlinemeasuresofnationalwellbeingdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -383,19 +422,6 @@
     "type": "economics",
     "description": "International student migration to the UK, 2020 to 2026. These are official statistics in development.",
     "url": "https://www.ons.gov.uk/releases/reasonforinternationalmigrationinternationalstudentsupdatedecember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Exploring quality of life and progress beyond GDP in the UK, drawing on the new quarterly headline national well-being measures.",
-    "url": "https://www.ons.gov.uk/releases/beyondgdpinsightsukheadlinemeasuresofnationalwellbeingdecember2026",
     "tags": [
       "ons uk release calendar",
       "economics",

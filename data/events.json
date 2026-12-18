@@ -234,45 +234,6 @@
     ]
   },
   {
-    "date": "2026-12-16",
-    "title": "Private rental affordability, England, Wales and Northern Ireland: 2025",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Private rent prices by country and English region, expressed as a percentage of gross monthly income of private renting households. Part of our additional measures of housing affordability series.",
-    "url": "https://www.ons.gov.uk/releases/privaterentalaffordabilityenglandwalesandnorthernireland2025",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Contributions to the 12-month rate of CPI(H) by import intensity: November 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "A longer time series of contributions to the Consumer Prices Index including owner occupiers' housing costs (CPIH) and Consumer Prices Index (CPI), UK, monthly.",
-    "url": "https://www.ons.gov.uk/releases/contributionstothe12monthrateofcpihbyimportintensitynovember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Private rent and house prices, UK: December 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "The Price Index of Private Rents (PIPR) measures private rent inflation for new and existing tenancies. The UK House Price Index measures house price inflation.",
-    "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukdecember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-12-17",
     "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
     "source": "Bank of England",
@@ -390,12 +351,12 @@
     ]
   },
   {
-    "date": "2026-12-17",
-    "title": "Preliminary current price estimates of UK own-account data assets: 2011 to 2024",
+    "date": "2026-12-18",
+    "title": "Labour demand volumes by Standard Occupation Classification (SOC 2020), UK: January 2017 to November 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Estimates of investment in current price own-account data assets, by industry, sector and occupation. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/preliminarycurrentpriceestimatesofukownaccountdataassets2011to2024",
+    "description": "These tables contain the number of online job adverts split by local authority and occupation (SOC 2020).",
+    "url": "https://www.ons.gov.uk/releases/labourdemandvolumesbystandardoccupationclassificationsoc2020ukjanuary2017tonovember2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -403,12 +364,12 @@
     ]
   },
   {
-    "date": "2026-12-17",
-    "title": "Foreign direct investment involving UK companies: 2025",
+    "date": "2026-12-18",
+    "title": "National balance sheet estimates for the UK: 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
-    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
+    "description": "Annual estimates of the market value of financial and non-financial assets for the UK, providing a measure of the nation's wealth.",
+    "url": "https://www.ons.gov.uk/releases/nationalbalancesheetestimatesfortheuk2026",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -416,12 +377,51 @@
     ]
   },
   {
-    "date": "2026-12-17",
-    "title": "Dwelling stock by tenure, UK: 2025",
+    "date": "2026-12-18",
+    "title": "Reason for international migration, international students update: December 2026",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
-    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
+    "description": "International student migration to the UK, 2020 to 2026. These are official statistics in development.",
+    "url": "https://www.ons.gov.uk/releases/reasonforinternationalmigrationinternationalstudentsupdatedecember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Exploring quality of life and progress beyond GDP in the UK, drawing on the new quarterly headline national well-being measures.",
+    "url": "https://www.ons.gov.uk/releases/beyondgdpinsightsukheadlinemeasuresofnationalwellbeingdecember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Retail sales, Great Britain: November 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "A first estimate of retail sales in volume and value terms, seasonally and non-seasonally adjusted.",
+    "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Retail sales, Great Britain: November 2026 time series",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "A first estimate of retail sales in volume and value terms, seasonally and non-seasonally adjusted",
+    "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026timeseries",
     "tags": [
       "ons uk release calendar",
       "economics",

@@ -313,11 +313,11 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Dwelling stock by tenure, UK: 2025",
+    "title": "Foreign direct investment involving UK companies: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
-    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
+    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
+    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -326,11 +326,11 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Foreign direct investment involving UK companies: 2025",
+    "title": "Dwelling stock by tenure, UK: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
-    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
+    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
+    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
     "tags": [
       "ons uk release calendar",
       "economics",

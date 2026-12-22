@@ -274,11 +274,11 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Dwelling stock by tenure, UK: 2025",
+    "title": "Foreign direct investment involving UK companies: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
-    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
+    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
+    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -287,11 +287,11 @@
   },
   {
     "date": "2026-12-17",
-    "title": "Foreign direct investment involving UK companies: 2025",
+    "title": "Dwelling stock by tenure, UK: 2025",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
-    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
+    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
+    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
     "tags": [
       "ons uk release calendar",
       "economics",
@@ -411,6 +411,19 @@
     "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026timeseries",
     "tags": [
       "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Minutes of the Money Market Committee meeting – December 2026",
+    "source": "Bank of England",
+    "type": "economics",
+    "description": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+    "tags": [
+      "bank of england",
       "economics",
       "economics"
     ]
@@ -773,6 +786,19 @@
     "type": "economics",
     "description": "09:45 (ET)\nOn eight scheduled dates each year, the Bank of Canada announces the setting for the overnight rate target in a press release explaining the factors behind the decision.",
     "url": "https://www.bankofcanada.ca/2027/12/interest-rate-announcement-december-8-2027/",
+    "tags": [
+      "bank of canada",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2027-12-22",
+    "title": "Publication: Summary of Deliberations",
+    "source": "Bank of Canada",
+    "type": "economics",
+    "description": "13:30 (ET)\nA summary of monetary policy deliberations by the Governing Council for the policy decision that was announced two weeks earlier.",
+    "url": "https://www.bankofcanada.ca/2027/12/publication-summary-of-deliberations-december-22-2027/",
     "tags": [
       "bank of canada",
       "economics",

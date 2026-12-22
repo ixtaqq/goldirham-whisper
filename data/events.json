@@ -247,58 +247,6 @@
     ]
   },
   {
-    "date": "2026-12-17",
-    "title": "Economic activity and social change in the UK, real-time indicators: 17 December 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Early experimental data and analysis on economic activity and social change in the UK. These real-time indicators are created using rapid response surveys, novel data sources and experimental methods.",
-    "url": "https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators17december2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Deaths registered monthly in England and Wales: November 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Number of deaths registered each month by area of usual residence for England and Wales, by region, county, health authorities, local and unitary authority, and London borough.",
-    "url": "https://www.ons.gov.uk/releases/deathsregisteredmonthlyinenglandandwalesnovember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Foreign direct investment involving UK companies: 2025",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Investment of UK companies abroad (outward) and foreign companies into the UK (inward), including investment flows, positions and earnings, by country, component and industry.",
-    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Dwelling stock by tenure, UK: 2025",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "The number of dwellings in the UK, and dwelling stock data by tenure for the UK’s constituent countries, where available.",
-    "url": "https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-12-18",
     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
     "source": "ECB Press Releases",
@@ -338,84 +286,6 @@
     ]
   },
   {
-    "date": "2026-12-18",
-    "title": "Labour demand volumes by Standard Occupation Classification (SOC 2020), UK: January 2017 to November 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "These tables contain the number of online job adverts split by local authority and occupation (SOC 2020).",
-    "url": "https://www.ons.gov.uk/releases/labourdemandvolumesbystandardoccupationclassificationsoc2020ukjanuary2017tonovember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Exploring quality of life and progress beyond GDP in the UK, drawing on the new quarterly headline national well-being measures.",
-    "url": "https://www.ons.gov.uk/releases/beyondgdpinsightsukheadlinemeasuresofnationalwellbeingdecember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "National balance sheet estimates for the UK: 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "Annual estimates of the market value of financial and non-financial assets for the UK, providing a measure of the nation's wealth.",
-    "url": "https://www.ons.gov.uk/releases/nationalbalancesheetestimatesfortheuk2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Reason for international migration, international students update: December 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "International student migration to the UK, 2020 to 2026. These are official statistics in development.",
-    "url": "https://www.ons.gov.uk/releases/reasonforinternationalmigrationinternationalstudentsupdatedecember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Retail sales, Great Britain: November 2026",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "A first estimate of retail sales in volume and value terms, seasonally and non-seasonally adjusted.",
-    "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Retail sales, Great Britain: November 2026 time series",
-    "source": "ONS UK Release Calendar",
-    "type": "economics",
-    "description": "A first estimate of retail sales in volume and value terms, seasonally and non-seasonally adjusted",
-    "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026timeseries",
-    "tags": [
-      "ons uk release calendar",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-12-21",
     "title": "Minutes of the Money Market Committee meeting – December 2026",
     "source": "Bank of England",
@@ -450,6 +320,136 @@
     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
     "tags": [
       "ecb press releases",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Business investment in the UK: July to September 2026 revised results",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Estimates of short-term indicators of investment in non-financial assets; business investment, and asset and sector breakdowns of total gross fixed capital formation.",
+    "url": "https://www.ons.gov.uk/releases/businessinvestmentintheukjulytoseptember2026revisedresults",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Consumer trends, UK: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Household final consumption expenditure (HHFCE) for the UK, as a measure of growth. Includes all spending on goods and services by members of UK households.",
+    "url": "https://www.ons.gov.uk/releases/consumertrendsukjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Quarterly economic commentary: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Economic commentary for the latest quarterly national accounts, prices and labour market indicators.",
+    "url": "https://www.ons.gov.uk/releases/quarterlyeconomiccommentaryjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Balance of payments, UK: July to September 2026 time series",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Quarterly summary of balance of payments accounts including the current account, capital transfers, transactions and levels of UK external assets and liabilities.",
+    "url": "https://www.ons.gov.uk/releases/balanceofpaymentsukjulytoseptember2026timeseries",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Public sector finances, UK: November 2026 time series",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "The time series datasets consistent with the Public sector finances, UK: November 2026 bulletin.",
+    "url": "https://www.ons.gov.uk/releases/publicsectorfinancesuknovember2026timeseries",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "UK Economic Accounts: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Provides detailed estimates of national product income and expenditure, UK sector accounts and UK balance of payments.",
+    "url": "https://www.ons.gov.uk/releases/ukeconomicaccountsjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Quarterly Sector Accounts, UK: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "A detailed breakdown of the components of sector accounts aggregates.",
+    "url": "https://www.ons.gov.uk/releases/ukquarterlysectoraccountsjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Public sector finances, UK: November 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "A presentational framework for the headline measures of Public Sector Finance Statistics (net borrowing net cash requirement and net debt) is explained in this release. This includes the reasons for changes in net borrowing (deficit) and debt.",
+    "url": "https://www.ons.gov.uk/releases/publicsectorfinancesuknovember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "GDP quarterly national accounts, UK: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "Revised quarterly estimate of gross domestic product (GDP) for the UK. Uses additional data to provide a more precise indication of economic growth than the first estimate.",
+    "url": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
+      "economics",
+      "economics"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Balance of payments, UK: July to September 2026",
+    "source": "ONS UK Release Calendar",
+    "type": "economics",
+    "description": "A measure of cross-border transactions between the UK and rest of the world. Includes trade, income, capital transfers and foreign assets and liabilities.",
+    "url": "https://www.ons.gov.uk/releases/balanceofpaymentsukjulytoseptember2026",
+    "tags": [
+      "ons uk release calendar",
       "economics",
       "economics"
     ]

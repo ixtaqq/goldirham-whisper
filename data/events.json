@@ -442,12 +442,12 @@
     ]
   },
   {
-    "date": "2026-12-22",
-    "title": "Balance of payments, UK: July to September 2026",
+    "date": "2026-12-23",
+    "title": "Foreign direct investment, contributions to UK trade: 2023",
     "source": "ONS UK Release Calendar",
     "type": "economics",
-    "description": "A measure of cross-border transactions between the UK and rest of the world. Includes trade, income, capital transfers and foreign assets and liabilities.",
-    "url": "https://www.ons.gov.uk/releases/balanceofpaymentsukjulytoseptember2026",
+    "description": "Insights on the contributions of companies with foreign direct investment links to UK trade.",
+    "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentcontributionstotradeuk2023",
     "tags": [
       "ons uk release calendar",
       "economics",

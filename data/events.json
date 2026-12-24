@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "title": "Market holiday — Labor Thanksgiving Day",
-    "source": "JPX / TSE",
-    "type": "exchange",
-    "description": "JPX / TSE closed for Labor Thanksgiving Day. Settlement and expiry cycles roll to the next session.",
-    "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
-    "tags": [
-      "jpx / tse",
-      "exchange",
-      "holiday"
-    ]
-  },
-  {
     "date": "2026-11-26",
     "title": "Payments systems Memorandum of Understanding",
     "source": "Bank of England",

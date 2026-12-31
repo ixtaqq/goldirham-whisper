@@ -752,5 +752,18 @@
       "economics",
       "economics"
     ]
+  },
+  {
+    "date": "2027-12-31",
+    "title": "Market holiday — Market Holiday",
+    "source": "JPX / TSE",
+    "type": "exchange",
+    "description": "JPX / TSE closed for Market Holiday. Settlement and expiry cycles roll to the next session.",
+    "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
+    "tags": [
+      "jpx / tse",
+      "exchange",
+      "holiday"
+    ]
   }
 ]

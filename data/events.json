@@ -1,31 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
-    "source": "Bank of England",
-    "type": "economics",
-    "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
-    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
-    "tags": [
-      "bank of england",
-      "economics",
-      "economics"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-    "source": "SEC Press Releases",
-    "type": "economics",
-    "description": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
-    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-    "tags": [
-      "sec press releases",
-      "economics",
-      "economics"
-    ]
-  },
-  {
     "date": "2026-12-04",
     "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
     "source": "SEC Press Releases",
